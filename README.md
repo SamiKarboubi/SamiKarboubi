@@ -23,12 +23,18 @@ Currently working on **Mentor.sh**, an AI coding mentor powered by LangGraph age
 </p>
 <p align="center">
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/SamiKarboubi/SamiKarboubi/cards/contributions-dark.svg">
-  <img src="https://raw.githubusercontent.com/SamiKarboubi/SamiKarboubi/cards/contributions-light.svg" width="400" alt="Notable contributions">
-</picture>
-<picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/SamiKarboubi/SamiKarboubi/cards/weekly-dark.svg">
   <img src="https://raw.githubusercontent.com/SamiKarboubi/SamiKarboubi/cards/weekly-light.svg" width="400" alt="Weekly rhythm">
+</picture>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/SamiKarboubi/SamiKarboubi/cards/streaks-dark.svg">
+  <img src="https://raw.githubusercontent.com/SamiKarboubi/SamiKarboubi/cards/streaks-light.svg" width="400" alt="Streaks">
+</picture>
+</p>
+<p align="center">
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/SamiKarboubi/SamiKarboubi/cards/repos-dark.svg">
+  <img src="https://raw.githubusercontent.com/SamiKarboubi/SamiKarboubi/cards/repos-light.svg" width="400" alt="Top repos">
 </picture>
 </p>
 <!-- cool-readme:end -->
